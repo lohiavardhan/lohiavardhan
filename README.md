@@ -1,4 +1,4 @@
-> last updated: 03 Dec 2026, 14:22 UTC
+> last updated: 04 Dec 2026, 12:41 UTC
 
 # i'm vardhan, i write code 
 
@@ -6,7 +6,7 @@
 
 ## 📊 stats
 ```
-commits:               986
+commits:               990
 contributed to:        29 repos
 lines of code written: 9,708,743
 ```
